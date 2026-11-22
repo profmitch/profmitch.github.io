@@ -11,7 +11,7 @@
 		}
 	],
 	"settings": {
-		"liveServer.settings.multiRootWorkspaceName": "profmitch.github.io",
+		"liveServer.settings.multiRootWorkspaceName": "Teaching",
 		"powershell.cwd": "ProfMitch.github.io"
 	},
 	"launch": {
